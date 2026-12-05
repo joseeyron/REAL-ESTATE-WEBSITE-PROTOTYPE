@@ -1,0 +1,8 @@
+{
+  "name": "Juan Dela Cruz Realty",
+  "description": "Independent real estate consultant serving Lipa City, Batangas, Laguna, Cavite, and selected areas of Metro Manila. Residential properties, condominiums, and investment advisory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

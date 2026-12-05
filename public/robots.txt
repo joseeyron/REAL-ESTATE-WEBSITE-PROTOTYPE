@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with your live domain before production launch
+Sitemap: https://www.fortisrealtycorp.com/sitemap.xml
